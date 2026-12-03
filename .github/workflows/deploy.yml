@@ -24,7 +24,7 @@ jobs:
           node-version: 20
           cache: npm
       # Auto-enable Pages and set the source to GitHub Actions (no manual setup)
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         with:
           enablement: true
       - run: npm ci
